@@ -1,0 +1,182 @@
+{
+  "get": "injuries",
+  "parameters": {
+    "fixture": "1200001"
+  },
+  "errors": [],
+  "results": 6,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": [
+    {
+      "player": {
+        "id": 70301,
+        "name": "Jugador Lesionado Rodilla",
+        "photo": "https://media.api-sports.io/football/players/70301.png",
+        "type": "Missing Fixture",
+        "reason": "Knee Injury"
+      },
+      "team": {
+        "id": 2539,
+        "name": "Alianza Lima",
+        "logo": "https://media.api-sports.io/football/teams/2539.png"
+      },
+      "fixture": {
+        "id": 1200001,
+        "timezone": "UTC",
+        "date": "2026-10-19T20:30:00+00:00",
+        "timestamp": 1792441800
+      },
+      "league": {
+        "id": 281,
+        "season": 2026,
+        "name": "Primera División",
+        "country": "Peru",
+        "logo": "https://media.api-sports.io/football/leagues/281.png",
+        "flag": "https://media.api-sports.io/flags/pe.svg"
+      }
+    },
+    {
+      "player": {
+        "id": 70302,
+        "name": "Jugador Expulsado Roja",
+        "photo": "https://media.api-sports.io/football/players/70302.png",
+        "type": "Missing Fixture",
+        "reason": "Red Card"
+      },
+      "team": {
+        "id": 2539,
+        "name": "Alianza Lima",
+        "logo": "https://media.api-sports.io/football/teams/2539.png"
+      },
+      "fixture": {
+        "id": 1200001,
+        "timezone": "UTC",
+        "date": "2026-10-19T20:30:00+00:00",
+        "timestamp": 1792441800
+      },
+      "league": {
+        "id": 281,
+        "season": 2026,
+        "name": "Primera División",
+        "country": "Peru",
+        "logo": null,
+        "flag": null
+      }
+    },
+    {
+      "player": {
+        "id": 70303,
+        "name": "Jugador Acumulacion Amarillas",
+        "photo": null,
+        "type": "Missing Fixture",
+        "reason": "Yellow Cards"
+      },
+      "team": {
+        "id": 2553,
+        "name": "Universitario",
+        "logo": "https://media.api-sports.io/football/teams/2553.png"
+      },
+      "fixture": {
+        "id": 1200001,
+        "timezone": "UTC",
+        "date": "2026-10-19T20:30:00+00:00",
+        "timestamp": 1792441800
+      },
+      "league": {
+        "id": 281,
+        "season": 2026,
+        "name": "Primera División",
+        "country": "Peru",
+        "logo": null,
+        "flag": null
+      }
+    },
+    {
+      "player": {
+        "id": 70304,
+        "name": "Jugador En Duda Muscular",
+        "photo": null,
+        "type": "Questionable",
+        "reason": "Muscle Injury"
+      },
+      "team": {
+        "id": 2553,
+        "name": "Universitario",
+        "logo": "https://media.api-sports.io/football/teams/2553.png"
+      },
+      "fixture": {
+        "id": 1200001,
+        "timezone": "UTC",
+        "date": "2026-10-19T20:30:00+00:00",
+        "timestamp": 1792441800
+      },
+      "league": {
+        "id": 281,
+        "season": 2026,
+        "name": "Primera División",
+        "country": "Peru",
+        "logo": null,
+        "flag": null
+      }
+    },
+    {
+      "player": {
+        "id": 70305,
+        "name": "Jugador Problema Cardiaco",
+        "photo": null,
+        "type": "Missing Fixture",
+        "reason": "Cardiac problems"
+      },
+      "team": {
+        "id": 2539,
+        "name": "Alianza Lima",
+        "logo": null
+      },
+      "fixture": {
+        "id": 1200001,
+        "timezone": "UTC",
+        "date": "2026-10-19T20:30:00+00:00",
+        "timestamp": 1792441800
+      },
+      "league": {
+        "id": 281,
+        "season": 2026,
+        "name": "Primera División",
+        "country": "Peru",
+        "logo": null,
+        "flag": null
+      }
+    },
+    {
+      "player": {
+        "id": 70306,
+        "name": "Jugador Convocado Seleccion",
+        "photo": null,
+        "type": "Missing Fixture",
+        "reason": "International duty"
+      },
+      "team": {
+        "id": 2553,
+        "name": "Universitario",
+        "logo": null
+      },
+      "fixture": {
+        "id": 1200001,
+        "timezone": "UTC",
+        "date": "2026-10-19T20:30:00+00:00",
+        "timestamp": 1792441800
+      },
+      "league": {
+        "id": 281,
+        "season": 2026,
+        "name": "Primera División",
+        "country": "Peru",
+        "logo": null,
+        "flag": null
+      }
+    }
+  ]
+}

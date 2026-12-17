@@ -1,0 +1,434 @@
+{
+  "get": "fixtures/headtohead",
+  "parameters": {
+    "h2h": "7-50"
+  },
+  "errors": [],
+  "results": 6,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": [
+    {
+      "fixture": {
+        "id": 701,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-10-19T18:00:00+02:00",
+        "timestamp": 1792425600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 91,
+          "name": "Estadio de Pruebas",
+          "city": "Ciudad Demo"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Liga Ficticia Sol",
+        "country": "Peru",
+        "logo": "https://assets.example.invalid/league.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 50,
+          "name": "Costa Demo",
+          "logo": "https://assets.example.invalid/teams/50.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7,
+          "name": "Sierra Demo",
+          "logo": "https://assets.example.invalid/teams/7.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 3,
+          "away": 3
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 704,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-10-30T18:00:00Z",
+        "timestamp": 1793383200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 91,
+          "name": "Estadio de Pruebas",
+          "city": "Ciudad Demo"
+        },
+        "status": {
+          "long": "Example status",
+          "short": "NS",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Liga Ficticia Sol",
+        "country": "Peru",
+        "logo": "https://assets.example.invalid/league.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 50,
+          "name": "Costa Demo",
+          "logo": "https://assets.example.invalid/teams/50.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7,
+          "name": "Sierra Demo",
+          "logo": "https://assets.example.invalid/teams/7.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 3,
+          "away": 3
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 703,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-10-19T15:30:00Z",
+        "timestamp": 1792423800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 91,
+          "name": "Estadio de Pruebas",
+          "city": "Ciudad Demo"
+        },
+        "status": {
+          "long": "Match Finished After Penalties",
+          "short": "PEN",
+          "elapsed": 120,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Liga Ficticia Sol",
+        "country": "Peru",
+        "logo": "https://assets.example.invalid/league.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 50,
+          "name": "Costa Demo",
+          "logo": "https://assets.example.invalid/teams/50.png",
+          "winner": true
+        },
+        "away": {
+          "id": 7,
+          "name": "Sierra Demo",
+          "logo": "https://assets.example.invalid/teams/7.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 3,
+          "away": 3
+        },
+        "penalty": {
+          "home": 4,
+          "away": 3
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 706,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-10-01T18:00:00Z",
+        "timestamp": 1790877600,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 91,
+          "name": "Estadio de Pruebas",
+          "city": "Ciudad Demo"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Liga Ficticia Sol",
+        "country": "Peru",
+        "logo": "https://assets.example.invalid/league.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 50,
+          "name": "Costa Demo",
+          "logo": "https://assets.example.invalid/teams/50.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7,
+          "name": "Sierra Demo",
+          "logo": "https://assets.example.invalid/teams/7.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 3,
+          "away": 3
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 702,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-10-19T12:30:00-05:00",
+        "timestamp": 1792431000,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 91,
+          "name": "Estadio de Pruebas",
+          "city": "Ciudad Demo"
+        },
+        "status": {
+          "long": "Match Finished After Extra Time",
+          "short": "AET",
+          "elapsed": 120,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Liga Ficticia Sol",
+        "country": "Peru",
+        "logo": "https://assets.example.invalid/league.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 50,
+          "name": "Costa Demo",
+          "logo": "https://assets.example.invalid/teams/50.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7,
+          "name": "Sierra Demo",
+          "logo": "https://assets.example.invalid/teams/7.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 3,
+          "away": 3
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 705,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-10-20T18:00:00Z",
+        "timestamp": 1792519200,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 91,
+          "name": "Estadio de Pruebas",
+          "city": "Ciudad Demo"
+        },
+        "status": {
+          "long": "Example status",
+          "short": "2H",
+          "elapsed": null,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Liga Ficticia Sol",
+        "country": "Peru",
+        "logo": "https://assets.example.invalid/league.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 50,
+          "name": "Costa Demo",
+          "logo": "https://assets.example.invalid/teams/50.png",
+          "winner": null
+        },
+        "away": {
+          "id": 7,
+          "name": "Sierra Demo",
+          "logo": "https://assets.example.invalid/teams/7.png",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 3,
+          "away": 3
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    }
+  ]
+}

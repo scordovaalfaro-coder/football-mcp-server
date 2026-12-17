@@ -1,0 +1,314 @@
+{
+  "get": "fixtures/headtohead",
+  "parameters": {
+    "h2h": "2539-2553"
+  },
+  "errors": [],
+  "results": 5,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": [
+    {
+      "fixture": {
+        "id": 1100001,
+        "referee": "Árbitro Ejemplo 1",
+        "timezone": "UTC",
+        "date": "2025-05-10T20:00:00+00:00",
+        "timestamp": 1746907200,
+        "venue": {
+          "id": 1245,
+          "name": "Estadio Alejandro Villanueva",
+          "city": "Lima"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Primera División",
+        "country": "Peru",
+        "season": 2025,
+        "round": "Apertura - 12"
+      },
+      "teams": {
+        "home": {
+          "id": 2539,
+          "name": "Alianza Lima",
+          "winner": true
+        },
+        "away": {
+          "id": 2553,
+          "name": "Universitario",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 0
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 0
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1100004,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-11-08T20:30:00+00:00",
+        "timestamp": 1794169800,
+        "venue": {
+          "id": 1246,
+          "name": "Estadio Monumental",
+          "city": "Lima"
+        },
+        "status": {
+          "long": "Not Started",
+          "short": "NS",
+          "elapsed": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Primera División",
+        "country": "Peru",
+        "season": 2026,
+        "round": "Clausura - 17"
+      },
+      "teams": {
+        "home": {
+          "id": 2553,
+          "name": "Universitario",
+          "winner": null
+        },
+        "away": {
+          "id": 2539,
+          "name": "Alianza Lima",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": null,
+        "away": null
+      },
+      "score": {
+        "halftime": {
+          "home": null,
+          "away": null
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1100003,
+        "referee": "Árbitro Ejemplo 3",
+        "timezone": "UTC",
+        "date": "2026-07-26T20:30:00+00:00",
+        "timestamp": 1785097800,
+        "venue": {
+          "id": 1246,
+          "name": "Estadio Monumental",
+          "city": "Lima"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Primera División",
+        "country": "Peru",
+        "season": 2026,
+        "round": "Clausura - 3"
+      },
+      "teams": {
+        "home": {
+          "id": 2553,
+          "name": "Universitario",
+          "winner": true
+        },
+        "away": {
+          "id": 2539,
+          "name": "Alianza Lima",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 1
+        },
+        "fulltime": {
+          "home": 2,
+          "away": 1
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1100002,
+        "referee": "Árbitro Ejemplo 2",
+        "timezone": "UTC",
+        "date": "2025-11-22T21:00:00+00:00",
+        "timestamp": 1763845200,
+        "venue": {
+          "id": 1240,
+          "name": "Estadio Nacional",
+          "city": "Lima"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "PEN",
+          "elapsed": 120
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Primera División",
+        "country": "Peru",
+        "season": 2025,
+        "round": "Play-offs - Final"
+      },
+      "teams": {
+        "home": {
+          "id": 2539,
+          "name": "Alianza Lima",
+          "winner": true
+        },
+        "away": {
+          "id": 2553,
+          "name": "Universitario",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 2
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 1,
+          "away": 1
+        },
+        "penalty": {
+          "home": 5,
+          "away": 4
+        }
+      }
+    },
+    {
+      "fixture": {
+        "id": 1100000,
+        "referee": "Árbitro Ejemplo 0",
+        "timezone": "UTC",
+        "date": "2024-08-15T20:00:00+00:00",
+        "timestamp": 1723752000,
+        "venue": {
+          "id": 1246,
+          "name": "Estadio Monumental",
+          "city": "Lima"
+        },
+        "status": {
+          "long": "Match Finished",
+          "short": "FT",
+          "elapsed": 90
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Primera División",
+        "country": "Peru",
+        "season": 2024,
+        "round": "Clausura - 6"
+      },
+      "teams": {
+        "home": {
+          "id": 2553,
+          "name": "Universitario",
+          "winner": null
+        },
+        "away": {
+          "id": 2539,
+          "name": "Alianza Lima",
+          "winner": null
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 0,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      }
+    }
+  ]
+}

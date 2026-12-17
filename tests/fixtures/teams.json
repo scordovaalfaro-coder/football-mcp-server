@@ -1,0 +1,1 @@
+{"get":"teams","parameters":{"search":"alianza"},"errors":[],"results":1,"paging":{"current":1,"total":1},"response":[{"team":{"id":2539,"name":"Alianza Lima","code":"ALI","country":"Peru","founded":1901,"national":false,"logo":"https://media.api-sports.io/football/teams/2539.png"},"venue":{"id":1,"name":"Estadio Alejandro Villanueva","city":"Lima","capacity":35000}}]}

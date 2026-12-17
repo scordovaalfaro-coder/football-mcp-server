@@ -1,0 +1,477 @@
+{
+  "get": "fixtures",
+  "parameters": {
+    "id": "9001"
+  },
+  "errors": [],
+  "results": 1,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": [
+    {
+      "fixture": {
+        "id": 9001,
+        "referee": null,
+        "timezone": "UTC",
+        "date": "2026-10-19T18:00:00Z",
+        "timestamp": 1792432800,
+        "periods": {
+          "first": null,
+          "second": null
+        },
+        "venue": {
+          "id": 91,
+          "name": "Estadio de Pruebas",
+          "city": "Ciudad Demo"
+        },
+        "status": {
+          "long": "Match Finished After Penalties",
+          "short": "PEN",
+          "elapsed": 120,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Liga Ficticia Sol",
+        "country": "Peru",
+        "logo": "https://assets.example.invalid/league.png",
+        "flag": null,
+        "season": 2026,
+        "round": "Regular Season - 20",
+        "standings": true
+      },
+      "teams": {
+        "home": {
+          "id": 50,
+          "name": "Costa Demo",
+          "logo": "https://assets.example.invalid/teams/50.png",
+          "winner": true
+        },
+        "away": {
+          "id": 7,
+          "name": "Sierra Demo",
+          "logo": "https://assets.example.invalid/teams/7.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 3
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": 1,
+          "away": 1
+        },
+        "extratime": {
+          "home": 3,
+          "away": 3
+        },
+        "penalty": {
+          "home": 4,
+          "away": 3
+        }
+      },
+      "lineups": [
+        {
+          "team": {
+            "id": 50,
+            "name": "Costa Demo",
+            "logo": "https://assets.example.invalid/teams/50.png",
+            "colors": {
+              "player": {
+                "primary": "112233",
+                "number": "ffffff",
+                "border": "112233"
+              },
+              "goalkeeper": {
+                "primary": "eecc00",
+                "number": "000000",
+                "border": "eecc00"
+              }
+            }
+          },
+          "formation": "4-2-3-1",
+          "startXI": [
+            {
+              "player": {
+                "id": 100,
+                "name": "Jugador Sol 100",
+                "number": 1,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 101,
+                "name": "Jugador Sol 101",
+                "number": 2,
+                "pos": null,
+                "grid": "1:2"
+              }
+            },
+            {
+              "player": {
+                "id": 102,
+                "name": "Jugador Sol 102",
+                "number": 3,
+                "pos": "D",
+                "grid": "1:3"
+              }
+            },
+            {
+              "player": {
+                "id": 103,
+                "name": "Jugador Sol 103",
+                "number": 4,
+                "pos": "D",
+                "grid": "1:4"
+              }
+            },
+            {
+              "player": {
+                "id": 104,
+                "name": "Jugador Sol 104",
+                "number": 5,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 105,
+                "name": "Jugador Sol 105",
+                "number": 6,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 106,
+                "name": "Jugador Sol 106",
+                "number": 7,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 107,
+                "name": "Jugador Sol 107",
+                "number": 8,
+                "pos": "D",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 108,
+                "name": "Jugador Sol 108",
+                "number": 9,
+                "pos": "D",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 109,
+                "name": "Jugador Sol 109",
+                "number": 10,
+                "pos": "D",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 110,
+                "name": "Jugador Sol 110",
+                "number": 11,
+                "pos": "D",
+                "grid": "3:3"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 120,
+                "name": "Suplente Sol Uno",
+                "number": 20,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 121,
+                "name": "Suplente Sol Dos",
+                "number": 21,
+                "pos": null,
+                "grid": null
+              }
+            }
+          ],
+          "coach": {
+            "id": 190,
+            "name": "Entrenador Demo Sol",
+            "photo": "https://assets.example.invalid/coach.png"
+          }
+        },
+        {
+          "team": {
+            "id": 7,
+            "name": "Sierra Demo",
+            "logo": "https://assets.example.invalid/teams/7.png",
+            "colors": {
+              "player": {
+                "primary": "112233",
+                "number": "ffffff",
+                "border": "112233"
+              },
+              "goalkeeper": {
+                "primary": "eecc00",
+                "number": "000000",
+                "border": "eecc00"
+              }
+            }
+          },
+          "formation": "4-2-3-1",
+          "startXI": [
+            {
+              "player": {
+                "id": 200,
+                "name": "Jugador Sol 200",
+                "number": 1,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 201,
+                "name": "Jugador Sol 201",
+                "number": 2,
+                "pos": null,
+                "grid": "1:2"
+              }
+            },
+            {
+              "player": {
+                "id": 202,
+                "name": "Jugador Sol 202",
+                "number": 3,
+                "pos": "D",
+                "grid": "1:3"
+              }
+            },
+            {
+              "player": {
+                "id": 203,
+                "name": "Jugador Sol 203",
+                "number": 4,
+                "pos": "D",
+                "grid": "1:4"
+              }
+            },
+            {
+              "player": {
+                "id": 204,
+                "name": "Jugador Sol 204",
+                "number": 5,
+                "pos": "D",
+                "grid": "2:1"
+              }
+            },
+            {
+              "player": {
+                "id": 205,
+                "name": "Jugador Sol 205",
+                "number": 6,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 206,
+                "name": "Jugador Sol 206",
+                "number": 7,
+                "pos": "D",
+                "grid": "2:3"
+              }
+            },
+            {
+              "player": {
+                "id": 207,
+                "name": "Jugador Sol 207",
+                "number": 8,
+                "pos": "D",
+                "grid": "2:4"
+              }
+            },
+            {
+              "player": {
+                "id": 208,
+                "name": "Jugador Sol 208",
+                "number": 9,
+                "pos": "D",
+                "grid": "3:1"
+              }
+            },
+            {
+              "player": {
+                "id": 209,
+                "name": "Jugador Sol 209",
+                "number": 10,
+                "pos": "D",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 210,
+                "name": "Jugador Sol 210",
+                "number": 11,
+                "pos": "D",
+                "grid": "3:3"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 220,
+                "name": "Suplente Sol Uno",
+                "number": 20,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 221,
+                "name": "Suplente Sol Dos",
+                "number": 21,
+                "pos": null,
+                "grid": null
+              }
+            }
+          ],
+          "coach": {
+            "id": 290,
+            "name": "Entrenador Demo Sol",
+            "photo": "https://assets.example.invalid/coach.png"
+          }
+        }
+      ],
+      "events": [
+        {
+          "time": {
+            "elapsed": 65,
+            "extra": null
+          },
+          "team": {
+            "id": 50,
+            "name": "Costa Demo",
+            "logo": "https://assets.example.invalid/teams/50.png"
+          },
+          "player": {
+            "id": 110,
+            "name": "Sale Demo Sol"
+          },
+          "assist": {
+            "id": 120,
+            "name": "Entra Demo Sol"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 120,
+            "extra": null
+          },
+          "team": {
+            "id": 50,
+            "name": "Costa Demo",
+            "logo": "https://assets.example.invalid/teams/50.png"
+          },
+          "player": {
+            "id": 111,
+            "name": "Tirador Demo Sol"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Penalty",
+          "comments": "Penalty Shootout"
+        }
+      ],
+      "statistics": [
+        {
+          "team": {
+            "id": 50,
+            "name": "Costa Demo",
+            "logo": "https://assets.example.invalid/teams/50.png"
+          },
+          "statistics": [
+            {
+              "type": "bAlL pOsSeSsIoN",
+              "value": "64%"
+            },
+            {
+              "type": "PASSES %",
+              "value": "81%"
+            },
+            {
+              "type": "EXPECTED_GOALS",
+              "value": "1.37"
+            },
+            {
+              "type": "Total Shots",
+              "value": 12
+            },
+            {
+              "type": "Corner Kicks",
+              "value": null
+            },
+            {
+              "type": "goals_prevented",
+              "value": "0.31"
+            }
+          ]
+        },
+        {
+          "team": {
+            "id": 7,
+            "name": "Sierra Demo",
+            "logo": "https://assets.example.invalid/teams/7.png"
+          },
+          "statistics": [
+            {
+              "type": "Ball Possession",
+              "value": "36%"
+            },
+            {
+              "type": "Passes %",
+              "value": "not-a-number"
+            }
+          ]
+        }
+      ],
+      "players": []
+    }
+  ]
+}

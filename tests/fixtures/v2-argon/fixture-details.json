@@ -1,0 +1,494 @@
+{
+  "get": "fixtures",
+  "parameters": {
+    "id": "1200001"
+  },
+  "errors": [],
+  "results": 1,
+  "paging": {
+    "current": 1,
+    "total": 1
+  },
+  "response": [
+    {
+      "fixture": {
+        "id": 1200001,
+        "referee": "Kevin Ortega",
+        "timezone": "UTC",
+        "date": "2026-10-19T20:30:00+00:00",
+        "timestamp": 1792441800,
+        "periods": {
+          "first": 1792441800,
+          "second": 1792445400
+        },
+        "venue": {
+          "id": 1245,
+          "name": "Estadio Alejandro Villanueva",
+          "city": "Lima"
+        },
+        "status": {
+          "long": "Second Half",
+          "short": "2H",
+          "elapsed": 67,
+          "extra": null
+        }
+      },
+      "league": {
+        "id": 281,
+        "name": "Primera División",
+        "country": "Peru",
+        "logo": "https://media.api-sports.io/football/leagues/281.png",
+        "flag": "https://media.api-sports.io/flags/pe.svg",
+        "season": 2026,
+        "round": "Clausura - 15"
+      },
+      "teams": {
+        "home": {
+          "id": 2539,
+          "name": "Alianza Lima",
+          "logo": "https://media.api-sports.io/football/teams/2539.png",
+          "winner": true
+        },
+        "away": {
+          "id": 2553,
+          "name": "Universitario",
+          "logo": "https://media.api-sports.io/football/teams/2553.png",
+          "winner": false
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "score": {
+        "halftime": {
+          "home": 1,
+          "away": 0
+        },
+        "fulltime": {
+          "home": null,
+          "away": null
+        },
+        "extratime": {
+          "home": null,
+          "away": null
+        },
+        "penalty": {
+          "home": null,
+          "away": null
+        }
+      },
+      "events": [
+        {
+          "time": {
+            "elapsed": 19,
+            "extra": null
+          },
+          "team": {
+            "id": 2539,
+            "name": "Alianza Lima",
+            "logo": "https://media.api-sports.io/football/teams/2539.png"
+          },
+          "player": {
+            "id": 70101,
+            "name": "Delantero Local A"
+          },
+          "assist": {
+            "id": 70102,
+            "name": "Volante Local B"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 38,
+            "extra": null
+          },
+          "team": {
+            "id": 2553,
+            "name": "Universitario",
+            "logo": "https://media.api-sports.io/football/teams/2553.png"
+          },
+          "player": {
+            "id": 70201,
+            "name": "Defensor Visita A"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Card",
+          "detail": "Yellow Card",
+          "comments": "Foul"
+        },
+        {
+          "time": {
+            "elapsed": 46,
+            "extra": null
+          },
+          "team": {
+            "id": 2539,
+            "name": "Alianza Lima",
+            "logo": "https://media.api-sports.io/football/teams/2539.png"
+          },
+          "player": {
+            "id": 70103,
+            "name": "Jugador Que Sale"
+          },
+          "assist": {
+            "id": 70112,
+            "name": "Jugador Que Entra"
+          },
+          "type": "subst",
+          "detail": "Substitution 1",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 54,
+            "extra": null
+          },
+          "team": {
+            "id": 2553,
+            "name": "Universitario",
+            "logo": "https://media.api-sports.io/football/teams/2553.png"
+          },
+          "player": {
+            "id": 70209,
+            "name": "Delantero Visita B"
+          },
+          "assist": {
+            "id": null,
+            "name": null
+          },
+          "type": "Goal",
+          "detail": "Penalty",
+          "comments": null
+        },
+        {
+          "time": {
+            "elapsed": 63,
+            "extra": null
+          },
+          "team": {
+            "id": 2539,
+            "name": "Alianza Lima",
+            "logo": "https://media.api-sports.io/football/teams/2539.png"
+          },
+          "player": {
+            "id": 70112,
+            "name": "Jugador Que Entra"
+          },
+          "assist": {
+            "id": 70101,
+            "name": "Delantero Local A"
+          },
+          "type": "Goal",
+          "detail": "Normal Goal",
+          "comments": null
+        }
+      ],
+      "lineups": [
+        {
+          "team": {
+            "id": 2539,
+            "name": "Alianza Lima",
+            "logo": "https://media.api-sports.io/football/teams/2539.png",
+            "colors": {
+              "player": {
+                "primary": "001b48",
+                "number": "ffffff",
+                "border": "001b48"
+              },
+              "goalkeeper": {
+                "primary": "ffcc00",
+                "number": "000000",
+                "border": "ffcc00"
+              }
+            }
+          },
+          "coach": {
+            "id": 8001,
+            "name": "Entrenador Local",
+            "photo": "https://media.api-sports.io/football/coachs/8001.png"
+          },
+          "formation": "4-3-3",
+          "startXI": [
+            {
+              "player": {
+                "id": 70100,
+                "name": "Arquero Local",
+                "number": 1,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 70101,
+                "name": "Delantero Local A",
+                "number": 9,
+                "pos": "F",
+                "grid": "4:2"
+              }
+            },
+            {
+              "player": {
+                "id": 70102,
+                "name": "Volante Local B",
+                "number": 10,
+                "pos": "M",
+                "grid": "3:2"
+              }
+            },
+            {
+              "player": {
+                "id": 70103,
+                "name": "Jugador Que Sale",
+                "number": 8,
+                "pos": "M",
+                "grid": "3:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 70112,
+                "name": "Jugador Que Entra",
+                "number": 18,
+                "pos": "M",
+                "grid": null
+              }
+            },
+            {
+              "player": {
+                "id": 70113,
+                "name": "Arquero Suplente",
+                "number": 12,
+                "pos": "G",
+                "grid": null
+              }
+            }
+          ]
+        },
+        {
+          "team": {
+            "id": 2553,
+            "name": "Universitario",
+            "logo": "https://media.api-sports.io/football/teams/2553.png",
+            "colors": null
+          },
+          "coach": {
+            "id": 8002,
+            "name": "Entrenador Visita",
+            "photo": null
+          },
+          "formation": "3-5-2",
+          "startXI": [
+            {
+              "player": {
+                "id": 70200,
+                "name": "Arquero Visita",
+                "number": 1,
+                "pos": "G",
+                "grid": "1:1"
+              }
+            },
+            {
+              "player": {
+                "id": 70201,
+                "name": "Defensor Visita A",
+                "number": 4,
+                "pos": "D",
+                "grid": "2:2"
+              }
+            },
+            {
+              "player": {
+                "id": 70209,
+                "name": "Delantero Visita B",
+                "number": 11,
+                "pos": "F",
+                "grid": "4:1"
+              }
+            }
+          ],
+          "substitutes": [
+            {
+              "player": {
+                "id": 70215,
+                "name": "Suplente Visita",
+                "number": 20,
+                "pos": "F",
+                "grid": null
+              }
+            }
+          ]
+        }
+      ],
+      "statistics": [
+        {
+          "team": {
+            "id": 2539,
+            "name": "Alianza Lima",
+            "logo": "https://media.api-sports.io/football/teams/2539.png"
+          },
+          "statistics": [
+            {
+              "type": "Shots on Goal",
+              "value": 6
+            },
+            {
+              "type": "Shots off Goal",
+              "value": 4
+            },
+            {
+              "type": "Total Shots",
+              "value": 12
+            },
+            {
+              "type": "Blocked Shots",
+              "value": 2
+            },
+            {
+              "type": "Shots insidebox",
+              "value": 8
+            },
+            {
+              "type": "Shots outsidebox",
+              "value": 4
+            },
+            {
+              "type": "Fouls",
+              "value": 11
+            },
+            {
+              "type": "Corner Kicks",
+              "value": 5
+            },
+            {
+              "type": "Offsides",
+              "value": 2
+            },
+            {
+              "type": "Ball Possession",
+              "value": "64%"
+            },
+            {
+              "type": "Yellow Cards",
+              "value": 1
+            },
+            {
+              "type": "Red Cards",
+              "value": null
+            },
+            {
+              "type": "Goalkeeper Saves",
+              "value": 2
+            },
+            {
+              "type": "Total passes",
+              "value": 340
+            },
+            {
+              "type": "Passes accurate",
+              "value": 275
+            },
+            {
+              "type": "Passes %",
+              "value": "81%"
+            },
+            {
+              "type": "expected_goals",
+              "value": "1.37"
+            },
+            {
+              "type": "goals_prevented",
+              "value": 0
+            }
+          ]
+        },
+        {
+          "team": {
+            "id": 2553,
+            "name": "Universitario",
+            "logo": "https://media.api-sports.io/football/teams/2553.png"
+          },
+          "statistics": [
+            {
+              "type": "Shots on Goal",
+              "value": 3
+            },
+            {
+              "type": "Shots off Goal",
+              "value": 3
+            },
+            {
+              "type": "Total Shots",
+              "value": 7
+            },
+            {
+              "type": "Blocked Shots",
+              "value": 1
+            },
+            {
+              "type": "Shots insidebox",
+              "value": 4
+            },
+            {
+              "type": "Shots outsidebox",
+              "value": 3
+            },
+            {
+              "type": "Fouls",
+              "value": 14
+            },
+            {
+              "type": "Corner Kicks",
+              "value": 3
+            },
+            {
+              "type": "Offsides",
+              "value": null
+            },
+            {
+              "type": "Ball Possession",
+              "value": "36%"
+            },
+            {
+              "type": "Yellow Cards",
+              "value": 2
+            },
+            {
+              "type": "Red Cards",
+              "value": null
+            },
+            {
+              "type": "Goalkeeper Saves",
+              "value": 4
+            },
+            {
+              "type": "Total passes",
+              "value": 195
+            },
+            {
+              "type": "Passes accurate",
+              "value": 142
+            },
+            {
+              "type": "Passes %",
+              "value": "73%"
+            },
+            {
+              "type": "expected_goals",
+              "value": "0.84"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

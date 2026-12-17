@@ -1,0 +1,31 @@
+{
+  "name": "mcp-api-football",
+  "version": "0.3.0",
+  "description": "Servidor MCP remoto (Streamable HTTP) que conecta Claude con API-Football v3. Proyecto de práctica y portafolio, hecho con apoyo de IA.",
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "vitest run",
+    "inspector": "npx @modelcontextprotocol/inspector",
+    "grabar": "node --import tsx scripts/grabar-respuestas.mts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "express": "^5.1.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0",
+    "vitest": "^3.2.0"
+  }
+}

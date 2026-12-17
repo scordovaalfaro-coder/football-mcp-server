@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="oklch(32% 0.078 158)">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="oklch(27% 0.055 158)">
+  <title>MCP Football · Demo</title>
+  <meta name="description" content="Consulta las 13 herramientas del servidor MCP que conecta Claude con API-Football. Fichas de partido, JSON y peticiones en una misma demo.">
+  <link rel="icon" type="image/svg+xml" href="icons/ball.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Saltar a la herramienta</a>
+  <header class="top">
+    <div class="top-row">
+      <div class="brand">
+        <span class="brand-mark icon ball" aria-hidden="true"></span>
+        <div><h1>MCP Football</h1><p>Fútbol en datos, de la cancha a Claude.</p></div>
+      </div>
+      <div class="status" id="status" data-state="loading" role="status">
+        <span class="dot" aria-hidden="true"></span>
+        <span id="status-text">Comprobando el servidor…</span>
+      </div>
+    </div>
+    <section class="flow" id="pipeline" aria-label="Recorrido de la consulta" data-phase="idle">
+      <div class="step" id="flow-claude"><span class="node icon message" aria-hidden="true"></span><div><b>Claude</b><span class="flow-detail">Elige la herramienta</span></div></div>
+      <span class="connector" aria-hidden="true"></span>
+      <div class="step" id="flow-mcp"><span class="node icon server" aria-hidden="true"></span><div><b>Este servidor MCP</b><span class="flow-detail" id="flow-operation">Listo para consultar</span></div></div>
+      <span class="connector" aria-hidden="true"></span>
+      <div class="step" id="flow-api"><span class="node icon ball" aria-hidden="true"></span><div><b>API-Football</b><span class="flow-detail" id="flow-source">Comprobando la fuente</span></div></div>
+    </section>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" aria-label="Acceso y herramientas">
+      <details class="token-access" id="token-access" open>
+        <summary><span class="icon key" aria-hidden="true"></span><span id="access-title">Conectar el servidor</span><span class="icon chevron" aria-hidden="true"></span></summary>
+        <form id="token-form" autocomplete="off">
+          <label for="token">Token del servidor</label>
+          <div class="token-row">
+            <input id="token" type="password" spellcheck="false" autocapitalize="none" autocorrect="off" placeholder="MCP_AUTH_TOKEN de tu .env" aria-describedby="token-msg">
+            <button type="button" id="toggle-token" class="icon-btn" aria-label="Mostrar el token" aria-pressed="false" title="Mostrar u ocultar"><span class="icon eye" aria-hidden="true"></span></button>
+          </div>
+          <button type="submit" class="btn connect-btn" id="connect">Conectar</button>
+          <p class="hint" id="token-msg" role="status">Usa el mismo token que en Claude. Se guarda solo en esta pestaña.</p>
+        </form>
+      </details>
+      <details class="tool-picker" id="tool-picker" open>
+        <summary><span>Elegir herramienta</span><span class="icon chevron" aria-hidden="true"></span></summary>
+        <p class="nav-note" id="nav-count">Conecta para ver las herramientas.</p>
+        <nav id="tools" class="tools" aria-label="Herramientas"></nav>
+      </details>
+      <p class="sidebar-note">MCP es el protocolo que permite a Claude usar estas herramientas.</p>
+    </aside>
+
+    <main class="workspace" id="workspace" tabindex="-1">
+      <div id="live-message" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+      <div id="empty" class="empty">
+        <img class="pitch" src="icons/pitch.svg" width="240" height="148" alt="">
+        <h2>Tu próxima consulta empieza aquí</h2>
+        <p>Prueba lo que recibe Claude: un partido, sus estadísticas o la tabla de una liga.</p>
+        <ol>
+          <li>Conecta con el <code>MCP_AUTH_TOKEN</code> de tu archivo <code>.env</code>.</li>
+          <li>Elige una herramienta. Puedes ejecutar uno de sus ejemplos.</li>
+          <li>Compara el resultado con el JSON y la petición MCP.</li>
+        </ol>
+        <p class="note">Con datos de ejemplo puedes explorar sin gastar consultas de API-Football.</p>
+      </div>
+
+      <div id="tool-view" hidden>
+        <article class="tool-panel">
+          <div class="tool-head"><h2 id="tool-title"></h2><span id="tool-fn" class="fn-chip"></span></div>
+          <code id="tool-name" class="tool-id"></code>
+          <p id="tool-summary" class="desc"></p>
+          <p id="tool-context" class="note" hidden></p>
+          <details class="tool-help" id="tool-help">
+            <summary>Detalles y ayuda de la herramienta</summary>
+            <p id="tool-desc" class="desc"></p>
+          </details>
+          <div id="examples" class="examples"></div>
+          <form id="args-form" class="args" novalidate></form>
+          <div class="actions">
+            <button class="btn primary" id="run" form="args-form" type="submit">Ejecutar</button>
+            <button class="btn ghost" id="clear" type="button">Limpiar</button>
+            <span id="timing" class="muted"></span>
+          </div>
+        </article>
+
+        <section class="loading-result" id="loading-result" hidden aria-label="Consultando el resultado">
+          <p id="loading-label">Consultando…</p>
+          <div class="skeleton" aria-hidden="true"><span></span><div><i></i><b></b><i></i></div><span></span></div>
+        </section>
+        <article class="result" id="result" hidden aria-label="Resultado de la herramienta">
+          <div class="tabs" role="tablist" aria-label="Formato del resultado">
+            <button id="switch-view" role="tab" type="button" data-tab="view" aria-selected="true" aria-controls="tab-view" tabindex="0">Vista</button>
+            <button id="switch-json" aria-label="JSON que recibe Claude" role="tab" type="button" data-tab="json" aria-selected="false" aria-controls="tab-json" tabindex="-1"><span class="tab-desktop">JSON que recibe Claude</span><span class="tab-mobile" aria-hidden="true">JSON de Claude</span></button>
+            <button id="switch-request" role="tab" type="button" data-tab="request" aria-selected="false" aria-controls="tab-request" tabindex="-1">Petición MCP</button>
+          </div>
+          <div id="tab-view" class="tab" role="tabpanel" aria-labelledby="switch-view" tabindex="0"></div>
+          <div id="tab-json" class="tab" role="tabpanel" aria-labelledby="switch-json" tabindex="0" hidden>
+            <div class="code-head"><span id="json-size" class="muted"></span><button type="button" class="btn ghost small" id="copy-json">Copiar</button></div>
+            <pre class="code" id="json-out" tabindex="0" aria-label="JSON que recibe Claude"></pre>
+          </div>
+          <div id="tab-request" class="tab" role="tabpanel" aria-labelledby="switch-request" tabindex="0" hidden>
+            <p class="note">Esta es la petición que envía Claude. El token está oculto.</p>
+            <pre class="code" id="request-out" tabindex="0" aria-label="Petición MCP enmascarada"></pre>
+          </div>
+        </article>
+      </div>
+    </main>
+  </div>
+  <footer class="foot">Proyecto de práctica hecho con apoyo de IA. Los clubes son reales; marcadores, jugadores y estadísticas son datos de ejemplo.</footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
