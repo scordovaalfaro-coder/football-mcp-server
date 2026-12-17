@@ -160,8 +160,7 @@ Dockerfile           Compilación y ejecución, sin secretos
 
 Proyecto de práctica para portafolio, construido a partir de los requisitos de un aviso real publicado en Workana (no fue un encargo pagado).
 
-- **Bryan Córdova** definió el alcance a partir del aviso, repartió el trabajo entre varias IA (Claude, Gemini y ChatGPT) con especificaciones y contratos por escrito, revisó cada entrega, encargó una auditoría de seguridad del código y pidió sus correcciones.
-- **El código final lo escribió y lo probó principalmente Claude**, reaprovechando partes de la entrega de Gemini. Las guías de `docs/12` a `docs/15` las redactó ChatGPT.
+- **Bryan Córdova** definió el alcance a partir del aviso y coordinó el desarrollo con asistentes de IA (Claude, Gemini y ChatGPT) mediante especificaciones y contratos por escrito. Revisó cada entrega, encargó una auditoría de seguridad y pidió sus correcciones.
 - **Pendiente:** probar contra API-Football real y desplegar en Railway. Hasta entonces, todo lo anterior está verificado solo con datos simulados.
 
 ## Licencia
