@@ -1,4 +1,6 @@
-# mcp-api-football · Versión 2
+# football-mcp-server
+
+Servidor MCP · versión 2 (paquete `mcp-api-football`)
 
 Servidor MCP remoto en TypeScript para consultar API-Football desde Claude: partidos, alineaciones, estadísticas, eventos, historial, forma, clasificación, ausencias y búsquedas.
 
@@ -40,9 +42,11 @@ Las herramientas devuelven JSON compacto y structuredContent. Los campos nulos s
 
 ## Inicio rápido local, sin gastar API
 
-Requiere Node.js 20.12 o superior. Se recomienda una rama LTS vigente. Abrir la carpeta con package.json y ejecutar:
+Requiere Node.js 20.12 o superior. Se recomienda una rama LTS vigente.
 
 ```sh
+git clone https://github.com/scordovaalfaro-coder/football-mcp-server.git
+cd football-mcp-server
 npm ci
 ```
 
