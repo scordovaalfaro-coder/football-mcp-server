@@ -20,6 +20,12 @@ Servidor MCP remoto en TypeScript para consultar API-Football desde Claude: part
 | Lesionados, suspendidos y dudas | get_injuries |
 | Búsqueda de equipos y ligas | search, list_leagues |
 
+## Captura
+
+Página de prueba en el navegador (`/demo`) ejecutando *Forma reciente* con datos de ejemplo:
+
+![Demo: forma reciente de un equipo con datos de ejemplo](docs/capturas/demo-forma-reciente.jpg)
+
 ## Las 13 herramientas
 
 | Herramienta | Uso |
